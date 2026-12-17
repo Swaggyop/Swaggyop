@@ -5,8 +5,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:e50914&height=220&section=header&text=SASWATKUMAR&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Saswat%20Kumar%20%7C%20Cybersecurity%20%C3%97%20Creative%20Engineering&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 <div align="center">
   <picture>
-    <source type="image/webp" srcset="assets/crimson-sovereign.webp">
-    <img src="assets/crimson-sovereign-transparent.gif" alt="Animated crimson sovereign: a horned, winged figure with blood-red hair, a rotating sigil halo and glowing red eyes" width="450">
+    <source type="image/webp" srcset="crimson-sovereign.webp">
+    <img src="crimson-sovereign-transparent.gif" alt="Animated crimson sovereign: a horned, winged figure with blood-red hair, a rotating sigil halo and glowing red eyes" width="450">
   </picture>
 </div>
 <a href="https://github.com/Swaggyop">
