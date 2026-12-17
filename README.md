@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:e50914&height=220&section=header&text=GENGASKHAN&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Saswat%20Kumar%20%7C%20Cybersecurity%20%C3%97%20Creative%20Engineering&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:e50914&height=220&section=header&text=SASWAT KUMAR&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Saswat%20Kumar%20%7C%20Cybersecurity%20%C3%97%20Creative%20Engineering&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/Swaggyop">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=900&color=E50914&center=true&vCenter=true&width=700&lines=%22I+don't+have+magic.+I+have+code.%22;Cybersecurity+%7C+Full-Stack+%7C+3D+Web;Surpassing+my+limits.+Every.+Single.+Day.;Building+tools+that+hunt+threats+in+style." alt="Typing SVG" />
